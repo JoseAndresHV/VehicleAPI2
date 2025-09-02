@@ -1,0 +1,6 @@
+@VehicleAPI2_HostAddress = http://localhost:5234
+
+GET {{VehicleAPI2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
